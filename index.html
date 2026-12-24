@@ -4,21 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <div id="theme">
-        <link rel="stylesheet" type="text/css" href="styles/main.css">
-        <link rel="stylesheet" type="text/css" href="styles/black.css">
-    </div>
-    <script defer>
-        function f1() {
-            document.getElementById('theme').innerHTML = '<link rel="stylesheet" type="text/css" href="styles/main.css">\n    <link rel="stylesheet" type="text/css" href="styles/purple.css">'
-        }
-        function f2() {
-            document.getElementById('theme').innerHTML = '<link rel="stylesheet" type="text/css" href="styles/main.css">\n    <link rel="stylesheet" type="text/css" href="styles/gold.css">'
-        }
-        function f3() {
-            document.getElementById('theme').innerHTML = '<link rel="stylesheet" type="text/css" href="styles/main.css">\n    <link rel="stylesheet" type="text/css" href="styles/black.css">'
-        }
-    </script>
+    <link rel="stylesheet" type="text/css" href="styles/main.css">
+    <link rel="stylesheet" type="text/css" id="theme-css" href="styles/black.css">
+    <script src="themeswitch.js"></script>
     <title>Philosophy</title>
 </head>
 
@@ -101,9 +89,9 @@
     <div class="space"></div>
     <footer>
         <div class="themes">
-            <div class="items"><a href="#" onclick="f1(); return false;">Purple</a></div>
-            <div class="items"><a href="#" onclick="f2(); return false;">Gold</a></div>
-            <div class="items"><a href="#" onclick="f3(); return false;">Black</a></div>
+            <div class="items"><a href="#" data-theme="purple">Purple</a></div>
+            <div class="items"><a href="#" data-theme="gold">Gold</a></div>
+            <div class="items"><a href="#" data-theme="black">Black</a></div>
         </div>
         <div class="centrefooter">Elbow Removal Service</div>
         <div class="stupid">no</div>
